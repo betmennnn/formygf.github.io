@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for my gf</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #ffd6e7, #ffc1e3);
+        color: #4a2c2a;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow-y: auto;
+        transition: background 0.5s ease;
+        padding: 30px 10px;
+      }
+
+      section {
+        display: none;
+        text-align: center;
+        width: 100%;
+        max-width: 600px;
+        animation: fadeIn 1s ease;
+        margin-bottom: 50px;
+        position: relative;
+      }
+
+      section.active {
+        display: block;
+      }
+
+      h1 {
+        font-size: 2em;
+        margin-bottom: 15px;
+        color: #d63384;
+      }
+
+      p {
+        margin: 10px 0;
+        line-height: 1.6;
+        color: #5a3d3c;
+      }
+
+      button {
+        background-color: #ffb6c1;
+        border: none;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+        margin: 20px 10px 0;
+        font-size: 1em;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.2s ease;
+      }
+
+      button:hover {
+        transform: scale(1.05);
+        background-color: #ff91af;
+      }
+
+      iframe {
+        border-radius: 15px;
+        margin: 20px 0;
+        width: 100%;
+        height: 250px;
+      }
+
+      .floating-hearts span {
+        position: absolute;
+        bottom: -20px;
+        animation: floatUp 5s linear infinite;
+        color: #ff91af;
+        font-size: 20px;
+      }
+
+      @keyframes floatUp {
+        0% {
+          transform: translateY(0) scale(1);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-100vh) scale(0);
+          opacity: 0;
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.05);
+      }
+
+      footer {
+        margin-top: 40px;
+        font-size: 0.9em;
+        color: #9e6a6a;
+      }
+      /* Animasi hati halaman ketiga */
+    .love-animation {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 9999;
+    }
+
+    .love-animation span {
+      position: absolute;
+      bottom: -20px;
+      font-size: 20px;
+      opacity: 0.8;
+      animation: floatUp 5s linear infinite, sway 2s ease-in-out infinite alternate, rotateHeart 4s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(0.3); opacity: 0; }
+    }
+
+    @keyframes sway {
+      0% { transform: translateX(0); }
+      25% { transform: translateX(8px); }
+      50% { transform: translateX(-8px); }
+      75% { transform: translateX(5px); }
+      100% { transform: translateX(0); }
+    }
+
+    @keyframes rotateHeart {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Bintang lucu tambahan */
+    .star-animation span {
+      position: absolute;
+      font-size: 10px;
+      color: #ffea00;
+      opacity: 0.8;
+      animation: floatStar 4s linear infinite;
+    }
+
+    @keyframes floatStar {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(0.2); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating hearts selalu muncul di halaman 1 & 2 -->
+  <div class="floating-hearts"></div>
+    </style>
+  </head>
+  <body>
+    <!-- Floating hearts selalu muncul -->
+    <div class="floating-hearts"></div>
+    <!-- Halaman 1 -->
+    <section id="page1" class="active">
+      <h1>for my pretty girlfriend 💞</h1>
+      <p>
+        you came into my life without warning, and somehow, everything started
+        to make sense. you didn’t promise me a perfect love, but you gave me
+        something even better, peace, sincerity, and a reason to believe again.
+        your voice calms my storms, your presence feels like home, and your
+        heart loves me even when i’m hard to love. you are my quiet miracle the
+        kind of love that makes the world feel gentle again
+      </p>
+      <div class="floating-hearts"></div>
+      <button onclick="nextPage(2)">click mee</button>
+    </section>
+
+    <!-- Halaman 2 -->
+    <section id="page2">
+      <h1>you’re not just worth the wait, you are the reason i wait</h1>
+      <a href="https://youtu.be/F8NRhMgXv9g" target="_blank" rel="noopener">
+        sayang tonton ini lucukkk
+      </a>
+
+      <p>
+        “'Cause I don't wanna be in love with another Even in another life.”
+      </p>
+      <p>
+        haloo pacarrku yg sangaatttt cantikkk, ini sebenernya tugas coding aku
+        yg aku bilang kemarinn hehe, aku sayang kamuuu bgt bgt bgt, makasih ya
+        sayang udah nemenin aku teruss. padahal baru sebulan tapi kaya udah lama
+        bgt sama kamuu kenapa yaa, aku pengen sama kamu teruss yg lamaa. makasih
+        udah bikin aku percaya kalo ada orang yg masih sayang sama aku, aku
+        pengen ngetreat kamu sebaik mungkin, pengen kasih semuanya yg terbaik
+        buat kamu, pengen ngasih versi aku yg terbaik buat kamu, aku bahagia
+        sama kamu sayangg aku happy sama kamu, semoga kamu rasain apa yg aku
+        rasain juga yaa. maaf kalo aku belum bisa jadi apa yg kamu mau, belum
+        bisa bikin kamu seneng terus, belum bisa sayangin kamu kaya yg kamu
+        pengen, maaf aku belum bisa jadi pacar yg baik, belum bisa ngertiin
+        kamu, belum paham maunya kamu. aku pengen banget berubah jadi lebih baik
+        buat kamu buat aku, for u i try babe, for u i want to change to be the
+        person you deserve. aku pengen sama kamu terus, i want to love you like
+        the sun always there every day, even when you can’t see me, i want to
+        love you in the best way i can. i stay bb, i always stay with you, aku
+        selalu pengen sama kamu. tell me tentang apapun itu, kamu bisa cerita
+        apapun ke aku, aku selalu dukung kamu, i’m not just your lover, i’m your
+        home, your safe place, and your biggest supporter, and i always want to
+        know everything about you, even the smallest things. aku bikin ginian
+        pas kamu gi bobokk hihi nyenyak bgt kayanyaa sampe ga denger aku ngetik
+        brisik gini, sayang happy terus yaa jangan banyak sedihnya, jangan malu
+        buat minta tolong ke aku yaa, sayang banget aku sama kamuu, pengen peluk
+        kamuuu, ga sabar buat ketemu kamuu, stay with me ya sayangg. I LOVE YOU
+        MY GIRL 💗
+      </p>
+      <div>
+        <button onclick="prevPage(1)">backk</button>
+        <button onclick="nextPage(3)">nextt</button>
+      </div>
+    </section>
+
+    <!-- Halaman 3 -->
+    <section id="page3">
+      <h1>
+        You know I'll do anything you ask me to But, oh my God, I think I'm in
+        love with you
+      </h1>
+      <iframe
+        style="border-radius: 12px"
+        src="https://open.spotify.com/embed/track/1Y0QBDOCLuL5L2fUzyLpvx?utm_source=generator"
+        width="100%"
+        height="152"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"
+      ></iframe>
+
+ <!-- Animasi hati lucu -->
+    <div class="love-animation"></div>
+
+    <!-- Animasi bintang lucu -->
+    <div class="star-animation"></div>
+       <h3>
+        my pretty, cool, smart, kind, and endlessly amazing love💘💞💖🌹:
+     </h3>
+      <div class="gallery">
+        <img
+          src="https://i.pinimg.com/736x/81/a4/8c/81a48c5edfde5d34d49759945d81d62e.jpg"
+          alt="foto1"
+        />
+        <img
+          src="https://i.pinimg.com/736x/3b/03/41/3b03411d74defa02cb7b47601b062727.jpg"
+          alt="foto2"
+        />
+        <img
+          src="https://i.pinimg.com/736x/bf/69/f7/bf69f79adf4542ef8cab7b9816e5dbda.jpg"
+          alt="foto3"
+        />
+        <img
+          src="https://i.pinimg.com/736x/d7/83/ae/d783aeca07b6943295f519ece1145d27.jpg"
+          alt="foto4"
+        />
+        <img
+          src="https://i.pinimg.com/736x/5a/7d/5d/5a7d5d35c305daa99e085004890f2bc0.jpg"
+          alt="foto5"
+        />
+        <img
+          src="https://i.pinimg.com/736x/71/96/92/719692fc6bdb75cd4362d0a360a47925.jpg"
+          alt="foto6"
+        />
+      </div>
+
+      <div>
+        <button onclick="prevPage(2)">backk</button>
+      </div>
+
+      <footer>💖 i loveee youuuu babyyy 💖</footer>
+    </section>
+
+    <script>
+      function nextPage(page) {
+        document
+          .querySelectorAll("section")
+          .forEach((sec) => sec.classList.remove("active"));
+        document.getElementById(`page${page}`).classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function prevPage(page) {
+        document
+          .querySelectorAll("section")
+          .forEach((sec) => sec.classList.remove("active"));
+        document.getElementById(`page${page}`).classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // animasi hati untuk halaman 1 & 2
+    const heartsContainer = document.querySelector(".floating-hearts");
+    function createHeart() {
+      const heart = document.createElement("span");
+      heart.textContent = "💖";
+      heart.style.left = Math.random()*100+"vw";
+      heart.style.animationDuration = 3 + Math.random()*2 + "s";
+      heartsContainer.appendChild(heart);
+      setTimeout(()=>heart.remove(), 5000);
+    }
+    setInterval(createHeart, 400);
+
+    // animasi lucu halaman 3
+    const loveContainer = document.querySelector(".love-animation");
+    const starContainer = document.querySelector(".star-animation");
+
+    function createCuteHeart() {
+      const heart = document.createElement("span");
+      heart.textContent = "💖";
+      const size = 15 + Math.random()*25;
+      heart.style.fontSize = size + "px";
+      heart.style.left = Math.random()*100+"vw";
+      const colors = ["#ff4d4d","#ff91af","#ff66cc","#ffb6c1","#ff99aa"];
+      heart.style.color = colors[Math.floor(Math.random()*colors.length)];
+      heart.style.animationDuration = 3 + Math.random()*3 + "s";
+      loveContainer.appendChild(heart);
+      setTimeout(()=>heart.remove(), 6000);
+    }
+
+    function createStar() {
+      const star = document.createElement("span");
+      star.textContent = "✨";
+      const size = 5 + Math.random()*10;
+      star.style.fontSize = size+"px";
+      star.style.left = Math.random()*100+"vw";
+      star.style.animationDuration = 2 + Math.random()*2+"s";
+      starContainer.appendChild(star);
+      setTimeout(()=>star.remove(), 4000);
+    }
+
+    setInterval(createCuteHeart, 300);
+    setInterval(createStar, 200);
+    </script>
+  </body>
+</html>
